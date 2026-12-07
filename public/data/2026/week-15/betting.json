@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 15,
+  "season_type": "regular",
+  "updated_at": "2026-12-07T22:20:20Z",
+  "ratings_updated_at": "2026-12-07T22:20:13Z",
+  "hfa": 3.06853969,
+  "hfa_source": "Production model hfa attribute",
+  "schedule_updated_at": "2026-12-07T22:20:20Z",
+  "schedule_status": "refreshed",
+  "schedule_source": "CollegeFootballData schedule",
+  "market_source": "CollegeFootballData via cfbfastR::cfbd_betting_lines",
+  "market_retrieved_at": "2026-12-07T22:20:20Z",
+  "market_status": "Latest available sportsbook lines retrieved from CollegeFootballData.",
+  "provider_policy": "DraftKings, ESPN Bet, Bovada, Caesars, consensus, then provider name; one quoted line per game",
+  "games": [
+    {
+      "game_id": "401862844",
+      "week": 15,
+      "season_type": "regular",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "time_tbd": false,
+      "away_team_id": "2426",
+      "away_team": "Navy",
+      "home_team_id": "349",
+      "home_team": "Army",
+      "neutral_site": true,
+      "market_spread": 1.5,
+      "market_provider": "DraftKings",
+      "market_retrieved_at": "2026-12-07T22:20:20Z",
+      "market_updated_at": null
+    }
+  ]
+}
