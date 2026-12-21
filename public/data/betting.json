@@ -3,178 +3,18 @@
   "season": 2026,
   "week": 1,
   "season_type": "postseason",
-  "updated_at": "2026-12-15T05:57:30Z",
-  "ratings_updated_at": "2026-12-15T05:57:23Z",
+  "updated_at": "2026-12-21T18:27:18Z",
+  "ratings_updated_at": "2026-12-21T18:27:06Z",
   "hfa": 3.06853969,
   "hfa_source": "Production model hfa attribute",
-  "schedule_updated_at": "2026-12-15T05:57:30Z",
+  "schedule_updated_at": "2026-12-21T18:27:18Z",
   "schedule_status": "refreshed",
   "schedule_source": "CollegeFootballData schedule",
   "market_source": "CollegeFootballData via cfbfastR::cfbd_betting_lines",
-  "market_retrieved_at": "2026-12-15T05:57:30Z",
+  "market_retrieved_at": "2026-12-21T18:27:18Z",
   "market_status": "Latest available sportsbook lines retrieved from CollegeFootballData.",
   "provider_policy": "DraftKings, ESPN Bet, Bovada, Caesars, consensus, then provider name; one quoted line per game",
   "games": [
-    {
-      "game_id": "401874403",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-15T22:30:00Z",
-      "time_tbd": false,
-      "away_team_id": "338",
-      "away_team": "Kennesaw State",
-      "home_team_id": "202",
-      "home_team": "Tulsa",
-      "neutral_site": true,
-      "market_spread": -4,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874404",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-16T02:00:00Z",
-      "time_tbd": false,
-      "away_team_id": "2084",
-      "away_team": "Buffalo",
-      "home_team_id": "249",
-      "home_team": "North Texas",
-      "neutral_site": true,
-      "market_spread": -12.5,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401932016",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-17T00:30:00Z",
-      "time_tbd": false,
-      "away_team_id": "6",
-      "away_team": "South Alabama",
-      "home_team_id": "278",
-      "home_team": "Fresno State",
-      "neutral_site": true,
-      "market_spread": -4.5,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874405",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-18T16:00:00Z",
-      "time_tbd": false,
-      "away_team_id": "41",
-      "away_team": "UConn",
-      "home_team_id": "2226",
-      "home_team": "Florida Atlantic",
-      "neutral_site": false,
-      "market_spread": 2.5,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874406",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "time_tbd": false,
-      "away_team_id": "2132",
-      "away_team": "Cincinnati",
-      "home_team_id": "333",
-      "home_team": "Alabama",
-      "neutral_site": true,
-      "market_spread": -14,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874295",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "time_tbd": false,
-      "away_team_id": "84",
-      "away_team": "Indiana",
-      "home_team_id": "252",
-      "home_team": "BYU",
-      "neutral_site": false,
-      "market_spread": -1.5,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874296",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-19T17:00:00Z",
-      "time_tbd": false,
-      "away_team_id": "2294",
-      "away_team": "Iowa",
-      "home_team_id": "2633",
-      "home_team": "Tennessee",
-      "neutral_site": false,
-      "market_spread": -4.5,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874297",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-19T20:30:00Z",
-      "time_tbd": false,
-      "away_team_id": "68",
-      "away_team": "Boise State",
-      "home_team_id": "251",
-      "home_team": "Texas",
-      "neutral_site": false,
-      "market_spread": -18.5,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874298",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-20T00:30:00Z",
-      "time_tbd": false,
-      "away_team_id": "2641",
-      "away_team": "Texas Tech",
-      "home_team_id": "2390",
-      "home_team": "Miami",
-      "neutral_site": false,
-      "market_spread": -7,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
-    {
-      "game_id": "401874407",
-      "week": 1,
-      "season_type": "postseason",
-      "kickoff": "2026-12-21T16:00:00Z",
-      "time_tbd": false,
-      "away_team_id": "2026",
-      "away_team": "App State",
-      "home_team_id": "2393",
-      "home_team": "Middle Tennessee",
-      "neutral_site": true,
-      "market_spread": 6,
-      "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
-      "market_updated_at": null
-    },
     {
       "game_id": "401874408",
       "week": 1,
@@ -188,7 +28,7 @@
       "neutral_site": true,
       "market_spread": -13.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -202,9 +42,9 @@
       "home_team_id": "193",
       "home_team": "Miami (OH)",
       "neutral_site": true,
-      "market_spread": 3,
+      "market_spread": 2.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -218,9 +58,9 @@
       "home_team_id": "290",
       "home_team": "Georgia Southern",
       "neutral_site": true,
-      "market_spread": -7.5,
+      "market_spread": -10.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -234,9 +74,9 @@
       "home_team_id": "264",
       "home_team": "Washington",
       "neutral_site": true,
-      "market_spread": -6,
+      "market_spread": -9.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -250,9 +90,9 @@
       "home_team_id": "55",
       "home_team": "Jacksonville State",
       "neutral_site": true,
-      "market_spread": 2.5,
+      "market_spread": 3,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -266,9 +106,9 @@
       "home_team_id": "2005",
       "home_team": "Air Force",
       "neutral_site": true,
-      "market_spread": -8.5,
+      "market_spread": -10,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -282,9 +122,9 @@
       "home_team_id": "204",
       "home_team": "Oregon State",
       "neutral_site": true,
-      "market_spread": -2.5,
+      "market_spread": -1.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -300,7 +140,7 @@
       "neutral_site": true,
       "market_spread": 3,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -314,9 +154,9 @@
       "home_team_id": "2655",
       "home_team": "Tulane",
       "neutral_site": true,
-      "market_spread": 2.5,
+      "market_spread": 1.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -332,7 +172,7 @@
       "neutral_site": true,
       "market_spread": -2.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -346,9 +186,9 @@
       "home_team_id": "77",
       "home_team": "Northwestern",
       "neutral_site": true,
-      "market_spread": -1.5,
+      "market_spread": -2.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -362,9 +202,9 @@
       "home_team_id": "221",
       "home_team": "Pittsburgh",
       "neutral_site": true,
-      "market_spread": 3.5,
+      "market_spread": 5.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -380,7 +220,7 @@
       "neutral_site": true,
       "market_spread": -6.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -394,9 +234,9 @@
       "home_team_id": "2117",
       "home_team": "Central Michigan",
       "neutral_site": true,
-      "market_spread": 3,
+      "market_spread": 3.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -410,9 +250,9 @@
       "home_team_id": "2116",
       "home_team": "UCF",
       "neutral_site": true,
-      "market_spread": -3.5,
+      "market_spread": -3,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -426,9 +266,9 @@
       "home_team_id": "259",
       "home_team": "Virginia Tech",
       "neutral_site": true,
-      "market_spread": -3.5,
+      "market_spread": -2.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -442,9 +282,9 @@
       "home_team_id": "12",
       "home_team": "Arizona",
       "neutral_site": true,
-      "market_spread": -4.5,
+      "market_spread": -5.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -460,7 +300,7 @@
       "neutral_site": true,
       "market_spread": -14.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -476,7 +316,7 @@
       "neutral_site": true,
       "market_spread": -2.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -492,7 +332,7 @@
       "neutral_site": true,
       "market_spread": -3.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -508,7 +348,7 @@
       "neutral_site": true,
       "market_spread": -7.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -524,7 +364,23 @@
       "neutral_site": true,
       "market_spread": -3,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
+      "market_updated_at": null
+    },
+    {
+      "game_id": "401874299",
+      "week": 1,
+      "season_type": "postseason",
+      "kickoff": "2026-12-31T00:30:00Z",
+      "time_tbd": false,
+      "away_team_id": "2390",
+      "away_team": "Miami",
+      "home_team_id": "254",
+      "home_team": "Utah",
+      "neutral_site": true,
+      "market_spread": 1,
+      "market_provider": "Bovada",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -538,9 +394,9 @@
       "home_team_id": "158",
       "home_team": "Nebraska",
       "neutral_site": true,
-      "market_spread": 3,
+      "market_spread": 2.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -556,7 +412,7 @@
       "neutral_site": true,
       "market_spread": -4.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -572,7 +428,7 @@
       "neutral_site": true,
       "market_spread": 1.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -588,7 +444,55 @@
       "neutral_site": true,
       "market_spread": -3,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
+      "market_updated_at": null
+    },
+    {
+      "game_id": "401874320",
+      "week": 1,
+      "season_type": "postseason",
+      "kickoff": "2027-01-01T17:00:00Z",
+      "time_tbd": false,
+      "away_team_id": "2294",
+      "away_team": "Iowa",
+      "home_team_id": "87",
+      "home_team": "Notre Dame",
+      "neutral_site": true,
+      "market_spread": -8.5,
+      "market_provider": "DraftKings",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
+      "market_updated_at": null
+    },
+    {
+      "game_id": "401874342",
+      "week": 1,
+      "season_type": "postseason",
+      "kickoff": "2027-01-01T21:00:00Z",
+      "time_tbd": false,
+      "away_team_id": "252",
+      "away_team": "BYU",
+      "home_team_id": "61",
+      "home_team": "Georgia",
+      "neutral_site": true,
+      "market_spread": -17.5,
+      "market_provider": "DraftKings",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
+      "market_updated_at": null
+    },
+    {
+      "game_id": "401874321",
+      "week": 1,
+      "season_type": "postseason",
+      "kickoff": "2027-01-02T01:00:00Z",
+      "time_tbd": false,
+      "away_team_id": "251",
+      "away_team": "Texas",
+      "home_team_id": "154",
+      "home_team": "Wake Forest",
+      "neutral_site": true,
+      "market_spread": 3,
+      "market_provider": "DraftKings",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -602,9 +506,9 @@
       "home_team_id": "275",
       "home_team": "Wisconsin",
       "neutral_site": true,
-      "market_spread": 4,
+      "market_spread": 3,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -618,9 +522,9 @@
       "home_team_id": "2348",
       "home_team": "Louisiana Tech",
       "neutral_site": true,
-      "market_spread": 4,
+      "market_spread": 7.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -634,9 +538,9 @@
       "home_team_id": "2449",
       "home_team": "North Dakota State",
       "neutral_site": true,
-      "market_spread": -10,
+      "market_spread": -10.5,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     },
     {
@@ -650,9 +554,9 @@
       "home_team_id": "99",
       "home_team": "LSU",
       "neutral_site": true,
-      "market_spread": -6.5,
+      "market_spread": -7,
       "market_provider": "DraftKings",
-      "market_retrieved_at": "2026-12-15T05:57:30Z",
+      "market_retrieved_at": "2026-12-21T18:27:18Z",
       "market_updated_at": null
     }
   ]
